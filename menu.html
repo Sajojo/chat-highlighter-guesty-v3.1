@@ -1,0 +1,71 @@
+<html>
+  <head>
+    <title>Chat Highlighter</title>
+    <style>
+      :root{
+        margin: 0;
+        padding: 0;
+      }
+
+      h1{
+        color: #412554;
+        margin: 0 0 10px 0;
+        font-size: 28px;
+      }
+
+      body{
+        background-color: #FFE4A8;
+        margin:0;
+        padding: 20px 15px;
+        width: 200px;
+        height: 120px;
+        display: flex;
+        align-items: center;
+      }
+
+      div.wrapper{
+        display: flex;
+        height: 100%;
+        width: auto;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: space-around;
+      }
+
+      .containBtn{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+      }
+
+      button{
+        border-radius: 10px;
+        border: 0px;
+        height: 40px;
+        width: 80px;
+        background-color: #412554;
+        color: #FFE4A8;
+        font-size: 18px;
+        font-weight: bold;
+        transition: transform 150ms ease-in-out;
+      }
+
+      button:hover{
+        transform: scale(110%);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <h1>Highlight Unreads</h1>
+      <div class="containBtn">
+        <button id="startBtn">Start</button>
+        <button id="stopBtn">Stop</button>
+      </div>
+      <script src="menu.js"></script>
+    </div>
+  </body>
+</html>
